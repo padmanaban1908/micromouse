@@ -24,7 +24,7 @@ micromouse/
 ├── code/
 │   ├── firmware/                      # Standalone Arduino IDE sketches (.ino)
 │   │   ├── 01_forward_sensors.ino     # Stage 1: Forward driving with sensor wall-centering
-│   │   ├── 02_turn_90_right.ino       # Stage 2: Precision 90° right turn with gyro feedback
+│   │   ├── 02_turn_90_degree.ino      # Stage 2: 90° in-place turn (soft start + slow down)
 │   │   ├── 03_encoder_calibration.ino # Stage 3: 4x Quadrature encoder CPR calibration tool
 │   │   ├── 04_move_1_metre.ino        # Stage 4: 1-metre precision distance test (PID + L/R sync)
 │   │   └── micromouse_robot.ino       # Full autonomous Left-Hand Rule & Floodfill solver
